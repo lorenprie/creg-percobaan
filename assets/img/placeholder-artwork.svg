@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder karya seni</title>
+  <desc id="desc">Ilustrasi abstrak bernuansa marun dan merah muda untuk menggantikan gambar karya.</desc>
+  <rect width="1200" height="800" fill="#F2DCDB"/>
+  <path d="M0 590C170 480 290 690 475 560s270-118 410-15 225 110 315 18v237H0Z" fill="#6C0820"/>
+  <circle cx="850" cy="275" r="115" fill="#F2AEBC"/>
+  <path d="M130 470 350 220l196 245-109 95Z" fill="#5A86CB" opacity=".8"/>
+  <path d="M613 503c52-112 133-153 232-121 74 24 122 90 166 171-128 36-258 34-398-50Z" fill="#3D5D91"/>
+  <text x="600" y="730" text-anchor="middle" fill="#6C0820" font-family="Georgia,serif" font-size="38">Gambar karya akan ditambahkan</text>
+</svg>

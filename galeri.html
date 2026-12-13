@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jelajahi Koleksi Seni | CREG Gallery</title>
+  <meta name="description" content="Cari dan saring koleksi seni CREG Gallery berdasarkan judul, seniman, kategori, medium, atau tahun. Baca konteks setiap karya dari galeri online.">
+  <meta name="keywords" content="koleksi seni, cari lukisan, galeri online, karya seni domain publik, CREG Gallery">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jelajahi Koleksi Seni | CREG Gallery">
+  <meta property="og:description" content="Telusuri karya seni pilihan dan temukan cerita di balik medium, seniman, dan zamannya.">
+  <meta property="og:url" content="galeri.html">
+  <meta property="og:image" content="assets/img/placeholder-artwork.svg">
+  <link rel="canonical" href="galeri.html">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="gallery">
+  <a class="skip-link" href="#konten">Lewati ke konten</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="CREG Gallery, beranda"><span class="brand-mark" aria-hidden="true">C</span><span class="brand-copy"><strong>CREG Gallery</strong><small>Ruang untuk melihat lebih dekat</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Buka navigasi"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama"><a href="index.html">Beranda</a><a href="galeri.html" aria-current="page">Galeri</a><a href="tentang.html">Tentang</a><button class="theme-toggle" type="button" aria-label="Aktifkan mode gelap"><span aria-hidden="true">◐</span><span class="theme-label">Mode gelap</span></button><details class="accessibility-menu"><summary>Pengaturan aksesibilitas</summary><div class="accessibility-panel"><fieldset class="text-size-controls"><legend>Ukuran teks</legend><div class="text-size-buttons"><button type="button" data-text-size="decrease" aria-label="Perkecil teks">A−</button><output class="text-size-value" aria-live="polite">100%</output><button type="button" data-text-size="increase" aria-label="Perbesar teks">A+</button></div><button class="text-size-reset" type="button">Atur ulang ukuran teks</button></fieldset><button class="contrast-toggle" type="button" aria-pressed="false">Kontras tinggi</button><button class="motion-toggle" type="button" aria-pressed="false">Kurangi animasi</button><p class="accessibility-status" role="status" aria-live="polite"></p></div></details></nav>
+    </div>
+  </header>
+  <main id="konten" class="page-main" tabindex="-1">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Beranda</a><span aria-hidden="true">/</span><span aria-current="page">Galeri</span></nav>
+    <header class="page-heading"><p class="eyebrow">KOLEKSI CREG GALLERY</p><h1>Jelajahi galeri seni</h1><p>Temukan karya berdasarkan judul, nama seniman, kategori, atau medium. Pilih sebuah karya untuk membaca cerita dan melihat seluruh detailnya.</p></header>
+    <section class="filter-panel" aria-label="Pencarian dan penyaringan karya">
+      <div class="filter-field search-field"><label for="art-search">Cari karya</label><input id="art-search" type="search" placeholder="Judul atau seniman…" autocomplete="off"></div>
+      <div class="filter-field"><label for="category-filter">Kategori</label><select id="category-filter"><option value="">Semua kategori</option></select></div>
+      <div class="filter-field"><label for="medium-filter">Medium</label><select id="medium-filter"><option value="">Semua medium</option></select></div>
+      <div class="filter-field"><label for="year-sort">Urutkan tahun</label><select id="year-sort"><option value="oldest">Terlama ke terbaru</option><option value="newest">Terbaru ke terlama</option></select></div>
+      <button class="button button-primary reset-filters" id="reset-filters" type="button">Atur ulang</button>
+    </section>
+    <p class="result-count" id="result-count" aria-live="polite">Memuat koleksi…</p>
+    <section class="art-grid" id="gallery-artworks" aria-label="Daftar karya seni">
+      <p class="loading-message">Memuat koleksi karya…</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><div><a class="footer-brand" href="index.html">CREG Gallery</a><p>Ruang untuk melihat lebih dekat.</p></div><div><h2 class="footer-heading">Jelajahi</h2><ul><li><a href="galeri.html">Galeri</a></li><li><a href="tentang.html">Tentang kami</a></li></ul></div><p class="footer-credit">Gambar koleksi masih berupa placeholder. Kredit dan status lisensi reproduksi tercantum di halaman detail.</p></div><div class="footer-bottom"><span>© <span data-year></span> CREG Gallery</span><a href="#konten">Kembali ke atas ↑</a></div></footer>
+</body>
+</html>

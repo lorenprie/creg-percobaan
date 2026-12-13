@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://creg-gallery.example/sitemap.xml
